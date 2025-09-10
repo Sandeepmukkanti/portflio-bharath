@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bharath | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1>Bharath</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+<section id="home" class="hero" class="reveal delay-1">
+  <div class="hero-overlay"></div>
+  <div class="hero-box">
+    <img src="bharath.jpeg" alt="Bharath" class="profile-img">
+    <h1>Hi, I'm <span>Mukkanti Bharath kumar</span></h1>
+    <p class="tagline">Web Developer | UI Designer | Programmer</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
+</section>
+
+
+
+<section id="about" class="reveal delay-2">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <div class="about-card profile-card">
+      <img src="bharath.jpeg" alt="Bharath" class="about-img">
+      <h3>Mukkanti Bharath kumar</h3>
+      <p>Web Developer</p>
+    </div>
+    <div class="about-card bio-card">
+      <h3>Who Am I?</h3>
+      <p>
+        I'm Bharath, a passionate Web Developer dedicated to building clean, responsive, and modern websites.
+        My focus is on creating visually appealing and user-friendly interfaces using the latest technologies.
+      </p>
+    </div>
+    <div class="about-card skills-card">
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML5 & CSS3</li>
+        <li>JavaScript (ES6+)</li>
+        <li>React.js</li>
+        <li>Node.js</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Projects Section -->
+<section id="projects"  class="reveal delay-2">
+
+  <div class="projects-box" >
+      <h2>Projects</h2>
+    <p class="no-projects">I’m currently working on some exciting projects. Stay tuned!</p>
+    <div class="project-card">Coming Soon</div>
+    <div class="project-card">Coming Soon</div>
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+ <!-- Contact Section -->
+<section class="contact" class="reveal delay-1">
+  <h2>Contact Me</h2>
+  <div class="contact-box">
+    <p>If you’d like to get in touch, feel free to reach out via email, phone, or social media!</p>
+    
+    <div class="contact-info">
+      <p><strong>Email:</strong>Bharathmukkanti20@gmail.com</p>
+      <p><strong>Phone:</strong> +91 9390809912</p>
+     
+      <p><strong>GitHub:</strong> <a href="#" target="_blank">https://github.com/Bharathmukkanti</a></p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Bharath | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+ <script>
+  // Reveal elements on scroll
+  function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+
+    for (let i = 0; i < reveals.length; i++) {
+      let windowHeight = window.innerHeight;
+      let elementTop = reveals[i].getBoundingClientRect().top;
+      let elementVisible = 100; // trigger point
+
+      if (elementTop < windowHeight - elementVisible) {
+        reveals[i].classList.add("active");
+      } else {
+        reveals[i].classList.remove("active");
+      }
+    }
+  }
+
+  window.addEventListener("scroll", revealOnScroll);
+</script>
+
+
+</body>
+</html>
